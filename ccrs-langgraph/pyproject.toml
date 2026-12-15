@@ -7,7 +7,7 @@ name = "ccrs-langgraph"
 description = "LangGraph adapter for the Java Course Check and Revision Strategies libraries"
 readme = "README.md"
 requires-python = ">=3.10"
-license = "LicenseRef-Not-Specified"
+license = "MIT"
 dynamic = ["version"]
 authors = [
   { name = "Stefan M. H. S. G." },
